@@ -1,0 +1,16 @@
+# Configuración con claves
+config/config.php
+
+# Datos descargados (fichero del MAPA, copias de la base de datos)
+database/datos/
+docs/mapa/
+
+# Dependencias y registros
+vendor/
+*.log
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
